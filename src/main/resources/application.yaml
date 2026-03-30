@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: demo22
+
+  messages:
+    basename: message
+    encoding: UTF-8
+
+  jackson:
+    serialization:
+      fail-on-empty-beans: false
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/demo_22
+    username: postgres
+    password: j@varasul2005
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        database: postgresql
+        format_sql: true
+    show-sql: true
+
+application:
+  security:
+    jwt:
+      secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+      access-token-expiration: 900000
+      refresh-token-expiration: 604800000
+
+server:
+  port: 8089
